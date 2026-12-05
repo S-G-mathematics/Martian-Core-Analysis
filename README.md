@@ -4,7 +4,7 @@
 
 A nine-module study of the Martian interior combining seismic-wave physics, numerical simulation, and machine learning. The project explores how P- and S-wave propagation and shadow zones can inform estimates of the state and radius of Mars' core.
 
-## Project scope
+## Research and implementation
 
 - Five theoretical modules covering material physics and seismic-wave behavior.
 - Four practical modules covering regression-based core-radius estimation, seismic anomaly detection, and 3D visualization.
@@ -44,11 +44,11 @@ These functions are reused across multiple modules.
 
 - `trace_ray(origin, direction, max_steps=1000)`:
     - This function traces the ray across the 2D cutaway of Mars, starting from the **origin** and propagating in the **direction** provided.
-    - The **Mathematics is implemented exactly**, so do not modify this unless you are adding more complexity to the ray tracing.
+    - Implements the project's ray-tracing procedure; changes should be checked against the assumed velocity model and numerical validation cases.
 
 - `plot_mars_cutaway_with_rays(raypaths, mars_radius=3389.5, core_mantle_boundary=1550.0)`:
     - This function plots the ray paths on a **matplotlib** cutout of Mars.
-    - **Do not modify** this function.
+    - This function controls the visualization; keep its geometry consistent with the physical model.
 
 The mainline code calls these functions, rendering rays starting at a specific origin and across a range of directions. You can edit the range of directions as needed.
 
