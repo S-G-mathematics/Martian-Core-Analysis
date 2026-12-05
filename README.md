@@ -1,12 +1,18 @@
-# Martian-Core-Analysis
+# Martian Core Analysis
 
-This project is the final submission and sums up all the work done under the Kriti 2025 Astronomy Project, titled **"Martian Core Analysis"**. The project focuses on the theoretical and conceptual understanding of P and S waves, their propagation, behavior, shadow zones, and the overall implementation of a huge dataset and simulations to determine the state and size of Mars' core.
+**Computational planetary seismology | Kriti 2025 Astronomy Project**
 
-The project consists of 9 modules in total:
-- **5 theoretical modules** focusing on material physics and seismic wave behaviors.
-- **4 practical modules** based on machine learning, using regression models to predict the core radius, detecting anomalies in seismic data, and finally creating a 3D simulation of Mars.
+A nine-module study of the Martian interior combining seismic-wave physics, numerical simulation, and machine learning. The project explores how P- and S-wave propagation and shadow zones can inform estimates of the state and radius of Mars' core.
 
-Reports, visualizations, and simulations are uploaded in the respective modules. You can navigate through the modules via the **File Structure.md** file, which should be located just above this `README.md` file.
+## Project scope
+
+- Five theoretical modules covering material physics and seismic-wave behavior.
+- Four practical modules covering regression-based core-radius estimation, seismic anomaly detection, and 3D visualization.
+- Interactive 2D wave propagation and ray-tracing simulations.
+
+[Module index](File%20Structure.md) · [Dataset documentation](Datasets.md) · [Final report](final_report%20%282%29.pdf)
+
+The repository is a project submission and research exploration, not a validated independent determination of Mars' interior properties.
 
 ---
 
